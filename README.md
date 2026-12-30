@@ -1,3 +1,5 @@
+<p align="center"><img src="./assets/hero.jpg" alt="nr2k27 Hero" width="100%" /></p>
+
 # nr2k27 — Justitia Tribunal Curated Skill Arsenal
 
 Konsolidiertes, forensisch geprüftes und sicherheitsgehärtetes Next-Gen-Skill-Repository, entstanden aus einem vollständigen **`/justitia-tribunal`**-Audit (`CODE-MODE`: `syzygos-anklaeger || advocatus-ermutiger` → `justitia-waage`) über **alle 29 GitHub-Repositories** von [`paul1064`](https://github.com/paul1064).
