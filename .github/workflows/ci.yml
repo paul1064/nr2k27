@@ -1,0 +1,17 @@
+name: nr2k27 Skill Verification CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Verify all 24 promoted skills & Red-Line regressions
+        run: node scripts/verify-all.mjs

@@ -1,0 +1,497 @@
+{
+  "repository": "paul1064/nr2k27",
+  "repos_scanned": 29,
+  "repos_with_skills": 8,
+  "raw_skill_occurrences": 36,
+  "unique_skill_names": 30,
+  "summary": {
+    "level_plus_2": 9,
+    "level_plus_1": 15,
+    "eliminated_total": 12,
+    "eliminated_unique_skills": 6,
+    "eliminated_duplicates": 6
+  },
+  "skills": [
+    {
+      "name": "justitia-tribunal",
+      "repo": "justitia-tribunal",
+      "source_path": "skills/justitia-tribunal/SKILL.md",
+      "cohort": "A",
+      "level_change": "+2",
+      "status": "PROMOTED_APEX",
+      "source_lines": 43,
+      "source_sha": "5775d7bccd53",
+      "scripts": [
+        "scripts/tribunal_workflow.py"
+      ]
+    },
+    {
+      "name": "triad-world-conductor",
+      "repo": "si-algo",
+      "source_path": ".agents/skills/triad-world-conductor/SKILL.md",
+      "cohort": "E",
+      "level_change": "RAUS",
+      "status": "ELIMINATED",
+      "source_lines": 24,
+      "source_sha": "f62e9efde5e5",
+      "scripts": []
+    },
+    {
+      "name": "sovereign-world-forge",
+      "repo": "si-algo",
+      "source_path": "skills/sovereign-world-forge/SKILL.md",
+      "cohort": "E",
+      "level_change": "RAUS",
+      "status": "ELIMINATED",
+      "source_lines": 24,
+      "source_sha": "da0a91dc1767",
+      "scripts": [
+        "scripts/test.mjs"
+      ]
+    },
+    {
+      "name": "evolve-it",
+      "repo": "ie-h",
+      "source_path": ".claude/skills/evolve-it/SKILL.md",
+      "cohort": "A",
+      "level_change": "+1",
+      "status": "PROMOTED_RESCUED",
+      "source_lines": 42,
+      "source_sha": "91e487ccc160",
+      "scripts": [
+        "scripts/evolve-check.mjs",
+        "scripts/test.mjs"
+      ]
+    },
+    {
+      "name": "fuse",
+      "repo": "ie-h",
+      "source_path": ".claude/skills/fuse/SKILL.md",
+      "cohort": "A",
+      "level_change": "RAUS",
+      "status": "ELIMINATED",
+      "source_lines": 39,
+      "source_sha": "42753698d1b8",
+      "scripts": [
+        "scripts/fuse-audit.mjs",
+        "scripts/test.mjs"
+      ]
+    },
+    {
+      "name": "goal-signal-check",
+      "repo": "ie-h",
+      "source_path": ".claude/skills/goal-signal-check/SKILL.md",
+      "cohort": "B",
+      "level_change": "+2",
+      "status": "PROMOTED_APEX",
+      "source_lines": 38,
+      "source_sha": "6d94b84da6f6",
+      "scripts": [
+        "scripts/test.mjs",
+        "scripts/verify.mjs"
+      ]
+    },
+    {
+      "name": "oracle-first-exploration",
+      "repo": "ie-h",
+      "source_path": ".claude/skills/oracle-first-exploration/SKILL.md",
+      "cohort": "B",
+      "level_change": "RAUS",
+      "status": "ELIMINATED_DUPLICATE",
+      "source_lines": 61,
+      "source_sha": "6f49275a732c",
+      "scripts": [
+        "examples/api-adapter.mjs",
+        "examples/api-blaettern.mjs",
+        "examples/config-adapter.mjs",
+        "examples/config-schalter.mjs",
+        "examples/game-adapter.mjs",
+        "examples/labyrinth.mjs",
+        "examples/toy-adapter.mjs",
+        "examples/zahlenschloss.mjs",
+        "scripts/explore.mjs",
+        "scripts/test.mjs"
+      ]
+    },
+    {
+      "name": "prompt-cache-check",
+      "repo": "ie-h",
+      "source_path": ".claude/skills/prompt-cache-check/SKILL.md",
+      "cohort": "C",
+      "level_change": "RAUS",
+      "status": "ELIMINATED_DUPLICATE",
+      "source_lines": 56,
+      "source_sha": "86a9c25119fc",
+      "scripts": [
+        "scripts/pcc.mjs",
+        "scripts/test.mjs"
+      ]
+    },
+    {
+      "name": "scale-it",
+      "repo": "ie-h",
+      "source_path": ".claude/skills/scale-it/SKILL.md",
+      "cohort": "A",
+      "level_change": "+1",
+      "status": "PROMOTED_RESCUED",
+      "source_lines": 84,
+      "source_sha": "1c7c54c1693f",
+      "scripts": [
+        "scripts/measure.mjs",
+        "scripts/test.mjs"
+      ]
+    },
+    {
+      "name": "self-improve",
+      "repo": "ie-h",
+      "source_path": ".claude/skills/self-improve/SKILL.md",
+      "cohort": "A",
+      "level_change": "+2",
+      "status": "PROMOTED_APEX",
+      "source_lines": 45,
+      "source_sha": "96f78108129d",
+      "scripts": [
+        "scripts/si.mjs",
+        "scripts/test.mjs"
+      ]
+    },
+    {
+      "name": "workflow-skill-creator",
+      "repo": "ie-h",
+      "source_path": ".claude/skills/workflow-skill-creator/SKILL.md",
+      "cohort": "A",
+      "level_change": "+1",
+      "status": "PROMOTED_RESCUED",
+      "source_lines": 41,
+      "source_sha": "348245b73d42",
+      "scripts": [
+        "scripts/scaffold.mjs",
+        "scripts/test.mjs"
+      ]
+    },
+    {
+      "name": "ableton-midi-coproducer",
+      "repo": "ableton-release-studio",
+      "source_path": "skills/ableton-midi-coproducer/SKILL.md",
+      "cohort": "D",
+      "level_change": "+2",
+      "status": "PROMOTED_APEX",
+      "source_lines": 23,
+      "source_sha": "4446edd1914a",
+      "scripts": [
+        "scripts/midi-check.mjs"
+      ]
+    },
+    {
+      "name": "frequenz-labor-builder",
+      "repo": "ableton-release-studio",
+      "source_path": "skills/frequenz-labor-builder/SKILL.md",
+      "cohort": "D",
+      "level_change": "+2",
+      "status": "PROMOTED_APEX",
+      "source_lines": 23,
+      "source_sha": "4950c6d6b9ca",
+      "scripts": [
+        "scripts/frequenz-gen.mjs"
+      ]
+    },
+    {
+      "name": "soundcloud-release-packager",
+      "repo": "ableton-release-studio",
+      "source_path": "skills/soundcloud-release-packager/SKILL.md",
+      "cohort": "D",
+      "level_change": "RAUS",
+      "status": "ELIMINATED",
+      "source_lines": 24,
+      "source_sha": "312aee96c193",
+      "scripts": [
+        "scripts/release-kit.mjs"
+      ]
+    },
+    {
+      "name": "tekno-werkbank",
+      "repo": "ableton-release-studio",
+      "source_path": "skills/tekno-werkbank/SKILL.md",
+      "cohort": "D",
+      "level_change": "+1",
+      "status": "PROMOTED_RESCUED",
+      "source_lines": 25,
+      "source_sha": "9972f8db4334",
+      "scripts": [
+        "scripts/tekno-blueprint.mjs"
+      ]
+    },
+    {
+      "name": "creator-launchpad",
+      "repo": "creator-growth-mcp",
+      "source_path": "skills/creator-launchpad/SKILL.md",
+      "cohort": "E",
+      "level_change": "+1",
+      "status": "PROMOTED_RESCUED",
+      "source_lines": 24,
+      "source_sha": "5a648b4df3d4",
+      "scripts": [
+        "scripts/launchpad.mjs",
+        "scripts/plan.mjs"
+      ]
+    },
+    {
+      "name": "shop-csv-analyst",
+      "repo": "creator-growth-mcp",
+      "source_path": "skills/shop-csv-analyst/SKILL.md",
+      "cohort": "E",
+      "level_change": "+1",
+      "status": "PROMOTED_RESCUED",
+      "source_lines": 32,
+      "source_sha": "7545cd0923e0",
+      "scripts": [
+        "scripts/analyze-sales.mjs"
+      ]
+    },
+    {
+      "name": "x-heavy-ranker",
+      "repo": "creator-growth-mcp",
+      "source_path": "skills/x-heavy-ranker/SKILL.md",
+      "cohort": "E",
+      "level_change": "+2",
+      "status": "PROMOTED_APEX",
+      "source_lines": 30,
+      "source_sha": "4e1ca417f551",
+      "scripts": [
+        "scripts/audit.mjs",
+        "scripts/seo-scorer.mjs",
+        "scripts/twitter-text.mjs"
+      ]
+    },
+    {
+      "name": "blind-playtest-audit",
+      "repo": "oracle-playtest-gate",
+      "source_path": "skills/blind-playtest-audit/SKILL.md",
+      "cohort": "B",
+      "level_change": "+1",
+      "status": "PROMOTED_RESCUED",
+      "source_lines": 38,
+      "source_sha": "414686f3ed25",
+      "scripts": [
+        "scripts/playtest-lint.mjs"
+      ]
+    },
+    {
+      "name": "brier-calibration-loop",
+      "repo": "oracle-playtest-gate",
+      "source_path": "skills/brier-calibration-loop/SKILL.md",
+      "cohort": "B",
+      "level_change": "+1",
+      "status": "PROMOTED_RESCUED",
+      "source_lines": 32,
+      "source_sha": "1eee0d959291",
+      "scripts": [
+        "scripts/calibrate.mjs"
+      ]
+    },
+    {
+      "name": "magic-patch-packager",
+      "repo": "oracle-playtest-gate",
+      "source_path": "skills/magic-patch-packager/SKILL.md",
+      "cohort": "B",
+      "level_change": "+1",
+      "status": "PROMOTED_RESCUED",
+      "source_lines": 34,
+      "source_sha": "a7d7c6801ce1",
+      "scripts": [
+        "scripts/pack-magic.mjs"
+      ]
+    },
+    {
+      "name": "oracle-first-exploration",
+      "repo": "oracle-playtest-gate",
+      "source_path": "skills/oracle-first-exploration/SKILL.md",
+      "cohort": "B",
+      "level_change": "+2",
+      "status": "PROMOTED_APEX",
+      "source_lines": 34,
+      "source_sha": "583b8c3e979e",
+      "scripts": [
+        "examples/game-adapter.mjs",
+        "examples/grid-adapter.mjs",
+        "examples/labyrinth.mjs",
+        "examples/toy-adapter.mjs",
+        "examples/zahlenschloss.mjs",
+        "scripts/explore.mjs"
+      ]
+    },
+    {
+      "name": "repo-xray",
+      "repo": "oracle-playtest-gate",
+      "source_path": "skills/repo-xray/SKILL.md",
+      "cohort": "B",
+      "level_change": "+2",
+      "status": "PROMOTED_APEX",
+      "source_lines": 31,
+      "source_sha": "629e99e59500",
+      "scripts": [
+        "scripts/xray.mjs"
+      ]
+    },
+    {
+      "name": "si-algo",
+      "repo": "oracle-playtest-gate",
+      "source_path": "skills/si-algo/SKILL.md",
+      "cohort": "A",
+      "level_change": "+1",
+      "status": "PROMOTED_RESCUED",
+      "source_lines": 30,
+      "source_sha": "2fadf6a066f4",
+      "scripts": [
+        "scripts/si-algo.mjs"
+      ]
+    },
+    {
+      "name": "variant-arena",
+      "repo": "oracle-playtest-gate",
+      "source_path": "skills/variant-arena/SKILL.md",
+      "cohort": "B",
+      "level_change": "+1",
+      "status": "PROMOTED_RESCUED",
+      "source_lines": 33,
+      "source_sha": "a48b3d21de3b",
+      "scripts": [
+        "scripts/arena.mjs"
+      ]
+    },
+    {
+      "name": "lockdown-audit-chain",
+      "repo": "agent-cache-guard",
+      "source_path": "skills/lockdown-audit-chain/SKILL.md",
+      "cohort": "C",
+      "level_change": "+1",
+      "status": "PROMOTED_RESCUED",
+      "source_lines": 35,
+      "source_sha": "4398b64b7e2c",
+      "scripts": [
+        "scripts/lockdown-audit.mjs"
+      ]
+    },
+    {
+      "name": "permission-allowlist",
+      "repo": "agent-cache-guard",
+      "source_path": "skills/permission-allowlist/SKILL.md",
+      "cohort": "C",
+      "level_change": "+1",
+      "status": "PROMOTED_RESCUED",
+      "source_lines": 34,
+      "source_sha": "5e9d3576f3bb",
+      "scripts": [
+        "scripts/allowlist.mjs"
+      ]
+    },
+    {
+      "name": "prompt-cache-check",
+      "repo": "agent-cache-guard",
+      "source_path": "skills/prompt-cache-check/SKILL.md",
+      "cohort": "C",
+      "level_change": "+2",
+      "status": "PROMOTED_APEX",
+      "source_lines": 46,
+      "source_sha": "f705cdfb3b3f",
+      "scripts": [
+        "scripts/pcc.mjs"
+      ]
+    },
+    {
+      "name": "sandbox-self-heal",
+      "repo": "agent-cache-guard",
+      "source_path": "skills/sandbox-self-heal/SKILL.md",
+      "cohort": "C",
+      "level_change": "RAUS",
+      "status": "ELIMINATED",
+      "source_lines": 33,
+      "source_sha": "9284c655c8b9",
+      "scripts": [
+        "scripts/health-probe.mjs"
+      ]
+    },
+    {
+      "name": "unified-memory-sync",
+      "repo": "agent-cache-guard",
+      "source_path": "skills/unified-memory-sync/SKILL.md",
+      "cohort": "C",
+      "level_change": "+1",
+      "status": "PROMOTED_RESCUED",
+      "source_lines": 38,
+      "source_sha": "67d5de46562d",
+      "scripts": [
+        "scripts/memory-sync.mjs"
+      ]
+    },
+    {
+      "name": "razz",
+      "repo": "agent-workflow-skills",
+      "source_path": ".agents/skills/razz/SKILL.md",
+      "cohort": "E",
+      "level_change": "RAUS",
+      "status": "ELIMINATED_DUPLICATE",
+      "source_lines": 82,
+      "source_sha": "762fdeec0ea9",
+      "scripts": []
+    },
+    {
+      "name": "goal-signal-check",
+      "repo": "agent-workflow-skills",
+      "source_path": "skills/goal-signal-check/SKILL.md",
+      "cohort": "B",
+      "level_change": "RAUS",
+      "status": "ELIMINATED_DUPLICATE",
+      "source_lines": 30,
+      "source_sha": "3d99082e0146",
+      "scripts": []
+    },
+    {
+      "name": "mc-claude-ableton",
+      "repo": "agent-workflow-skills",
+      "source_path": "skills/mc-claude-ableton/SKILL.md",
+      "cohort": "D",
+      "level_change": "RAUS",
+      "status": "ELIMINATED",
+      "source_lines": 70,
+      "source_sha": "88696540c17a",
+      "scripts": []
+    },
+    {
+      "name": "oracle-first-exploration",
+      "repo": "agent-workflow-skills",
+      "source_path": "skills/oracle-first-exploration/SKILL.md",
+      "cohort": "B",
+      "level_change": "RAUS",
+      "status": "ELIMINATED_DUPLICATE",
+      "source_lines": 52,
+      "source_sha": "20025128c091",
+      "scripts": [
+        "examples/toy-adapter.mjs",
+        "scripts/explore.mjs"
+      ]
+    },
+    {
+      "name": "razz",
+      "repo": "agent-workflow-skills",
+      "source_path": "skills/razz/SKILL.md",
+      "cohort": "E",
+      "level_change": "+1",
+      "status": "PROMOTED_RESCUED",
+      "source_lines": 82,
+      "source_sha": "762fdeec0ea9",
+      "scripts": []
+    },
+    {
+      "name": "scale-it",
+      "repo": "agent-workflow-skills",
+      "source_path": "skills/scale-it/SKILL.md",
+      "cohort": "A",
+      "level_change": "RAUS",
+      "status": "ELIMINATED_DUPLICATE",
+      "source_lines": 74,
+      "source_sha": "64a824fadf5c",
+      "scripts": []
+    }
+  ]
+}
